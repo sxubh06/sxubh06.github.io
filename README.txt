@@ -1,0 +1,1 @@
+Open index.html in Chrome to view your portfolio. Keep profile.jpg in the same folder as index.html so your circular profile photo displays.

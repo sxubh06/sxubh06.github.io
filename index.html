@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shubh Tiwari | Web Developer</title>
+<style>
+:root{--bg:#08070d;--panel:#14111f;--purple:#9b5cff;--text:#f5f1ff;--muted:#b8aecb}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Arial,sans-serif;line-height:1.6}
+header{position:sticky;top:0;background:#090711ed;backdrop-filter:blur(12px);padding:15px 7%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #292039;z-index:5}
+.logo{font-weight:800;color:var(--purple);font-size:22px}nav a{color:var(--text);text-decoration:none;margin-left:22px;font-size:14px}
+section{padding:75px 8%;max-width:1200px;margin:auto}.hero{min-height:78vh;display:flex;align-items:center;gap:55px;flex-wrap:wrap}
+.avatar{width:220px;height:220px;border-radius:50%;border:4px solid var(--purple);object-fit:cover;object-position:center 35%;box-shadow:0 0 45px #8d48ff55;flex-shrink:0}
+.eyebrow{color:var(--purple);letter-spacing:3px;text-transform:uppercase;font-size:13px;font-weight:bold}
+h1{font-size:clamp(42px,7vw,76px);line-height:1.05;margin:10px 0}h1 span{color:var(--purple)}h2{font-size:34px;margin:0 0 22px}.lead{font-size:20px;color:var(--muted)}p{color:var(--muted)}
+.btn{display:inline-block;background:var(--purple);color:white;text-decoration:none;padding:12px 22px;border-radius:30px;margin:12px 10px 0 0;font-weight:bold}
+.btn.outline{background:transparent;border:1px solid var(--purple)}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.card{background:var(--panel);border:1px solid #302442;border-radius:18px;padding:23px}.card h3{margin-top:0;color:#d8bdff}
+.tag{display:inline-block;background:#291b3d;color:#d9c2ff;padding:7px 12px;border-radius:20px;margin:5px;font-size:14px}
+.project{border-left:3px solid var(--purple)}a{color:#c9a5ff}
+footer{text-align:center;padding:35px;color:var(--muted);border-top:1px solid #292039}
+@media(max-width:650px){header{align-items:flex-start;gap:10px;flex-direction:column}nav a{margin:0 12px 0 0}.hero{gap:28px}.avatar{width:165px;height:165px;font-size:52px}section{padding:55px 6%}}
+</style>
+</head>
+<body>
+<header><div class="logo">SHUBH.</div><nav><a href="#about">About</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav></header>
+<section class="hero">
+<img class="avatar" src="profile.jpg" alt="Shubh Tiwari profile photo">
+<div><div class="eyebrow">Hello, welcome to my portfolio</div><h1>I'm <span>Shubh Tiwari</span></h1><div class="lead">Web Developer</div><p>AI & technology enthusiast, B.Tech CSE student, and aspiring entrepreneur from Mainpuri.</p><a class="btn" href="#contact">Contact Me</a><a class="btn outline" href="#projects">View Projects</a></div>
+</section>
+<section id="about"><div class="eyebrow">Get to know me</div><h2>About Me</h2><p>My name is Shubh Tiwari. I am a B.Tech CSE student at IIMT Engineering College, interested in web development, artificial intelligence, and building useful technology projects. I am based in Mainpuri and aspire to grow in AI and business.</p></section>
+<section id="education"><div class="eyebrow">My journey</div><h2>Education</h2><div class="card"><h3>IIMT Engineering College</h3><p><b>B.Tech – Computer Science & Engineering (AI)</b></p><p>Academic period: 2026–2030</p><p>Current year: 2026</p></div></section>
+<section id="skills"><div class="eyebrow">What I work with</div><h2>Skills</h2><p>These are starter skill labels based on the areas you mentioned. Edit them as you learn and gain experience.</p><div><span class="tag">C</span><span class="tag">C++</span><span class="tag">Java</span><span class="tag">Python</span><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">AI</span><span class="tag">Web Development</span></div></section>
+<section id="projects"><div class="eyebrow">What I've built</div><h2>Projects</h2><div class="card project"><h3>Smart House Automation System</h3><p>A smart-home project concept focused on making home functions easier to monitor and control using technology.</p></div></section>
+<section><div class="eyebrow">Future goals</div><h2>Interests & Career Goals</h2><div class="grid"><div class="card"><h3>Artificial Intelligence</h3><p>Learning how intelligent systems can solve real-world problems.</p></div><div class="card"><h3>Business</h3><p>Aiming to build entrepreneurial skills and create valuable ventures.</p></div></div></section>
+<section id="contact"><div class="eyebrow">Let's connect</div><h2>Contact</h2><div class="card"><p>Email: <a href="mailto:shubhtiwari12ais@gmail.com">shubhtiwari12ais@gmail.com</a></p><p>Instagram: <a href="https://www.instagram.com/sxubh6?lqvp=MWJwZnI0d2xhZ3JpdQ==" target="_blank" rel="noopener"> @sxubh6</a></p><p>Location: Mainpuri, Uttar Pradesh, India</p></div></section>
+<footer>© 2026 Shubh Tiwari. Made with passion.</footer>
+</body></html>
